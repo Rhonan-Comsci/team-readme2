@@ -1,7 +1,7 @@
 # THE larpers
 ## About
 
-I am Rhonan Zeus C. Batalon, a Grade 9 student at the Philippine Science High School System pursuing a STEM-focused curriculum.
+We are Grade 9 students at Philippine Science High School System pursuing a STEM-focused curriculum.
 ## Members
 
 **Rhonan Zeus C. Batalon | Student A | [Rhonan-Comsci](https://github.com/Rhonan-Comsci)**
