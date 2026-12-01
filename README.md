@@ -1,6 +1,8 @@
 # THE larpers
 ## About
-## Members:
+
+I am Rhonan Zeus C. Batalon, I'm about 5'5 feet , this is to show we know how to create a read me, and I am Grade 9
+## Members
 
 **Rhonan Zeus C. Batalon | Student A | Rhonan-Comsci**
 
